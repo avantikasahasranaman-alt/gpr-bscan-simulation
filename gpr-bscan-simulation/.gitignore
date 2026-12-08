@@ -1,0 +1,15 @@
+# Generated gprMax data and geometry
+*.out
+*.h5
+*.hdf5
+*.vti
+*.vtp
+*.vtu
+*.log
+
+# Local environments and OS/IDE files
+.venv/
+__pycache__/
+.vscode/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,20 @@
+#title: 3D Bscan - Buried Target in Soil
+
+#domain: 0.6 0.3 0.6
+#dx_dy_dz: 0.002 0.002 0.002
+#time_window: 30e-9
+
+#material: 4 0.001 1 0 soil
+
+#box: 0 0 0  0.6 0.17 0.6  soil
+
+#cylinder: 0 0.08 0.2  0.6 0.08 0.2  0.025 pec
+
+#waveform: ricker 1 1.5e9 mypulse
+
+#hertzian_dipole: z 0.1 0.195 0.2 mypulse
+
+#rx: 0.16 0.195 0.2
+
+#src_steps: 0.002 0 0
+#rx_steps: 0.002 0 0
